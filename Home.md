@@ -1,1 +1,8 @@
 # About
+
+Sensor Temperature Visualizer is python application for visualisation of dependencies between long term magnetic flux density (magnetic gradient data) and temperature.
+
+# API
+Application's API has two types of request:
+* GetData - request return all data from table
+* SaveData - load data from sensor, get current temperature and save all data to table
