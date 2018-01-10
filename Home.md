@@ -22,14 +22,30 @@ Application's API has two types of request:
 
 ### GetData
 To send http get request GetData use following addres:
+
 `.../getdata`
+
 You will receive all measured data in JSON format:
 
 `
 {
+
 'time':['timestamp1','timestamp2',...],
+
 'temp':['temperature1','temperature2',...],
+
 'flux_density':['density1','density2',...],
+
 'gradient'['gradient1','gradient2',...]
+
 }
 ` 
+### SaveData
+To send http set request SaveData use following addres:
+
+`.../save?time=value1&hz=value2&gzz=value3`
+
+Data from sensor send as parameters:
+* time ... timestamp value
+* hz ... magnetic flux density value
+* gzz ... magnetic gradient value
