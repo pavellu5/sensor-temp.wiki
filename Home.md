@@ -27,19 +27,14 @@ To send http get request GetData use following addres:
 
 You will receive all measured data in JSON format:
 
-`
+```
 {
-
 'time':['timestamp1','timestamp2',...],
-
 'temp':['temperature1','temperature2',...],
-
 'flux_density':['density1','density2',...],
-
 'gradient'['gradient1','gradient2',...]
-
 }
-` 
+```
 ### SaveData
 To send http set request SaveData use following addres:
 
