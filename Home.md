@@ -24,6 +24,7 @@ Application's API has two types of request:
 To send http get request GetData use following addres:
 `.../getdata`
 You will receive all measured data in JSON format:
+
 `
 {
 'time':['timestamp1','timestamp2',...],
