@@ -2,7 +2,7 @@
 
 Sensor Temperature Visualizer is python application for visualisation of dependencies between long term magnetic flux density (magnetic gradient data) and temperature.
 
-![Sensor](https://github.com/pavellu5/sensor-temp/blob/master/static/sensor.jpg)
+![Sensor]( sensor-temp/static/sensor.JPG )
 
 Magnetic sensor provides following data:
 * timestamp
