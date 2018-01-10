@@ -1,1 +1,1 @@
-Welcome to the sensor-temp wiki!
+# About
